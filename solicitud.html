@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Introducción accesible a las solicitudes HTTP y a los métodos GET y POST.">
+  <title>Solicitud HTTP | ¿Cómo funciona la Web?</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>¿Cómo funciona la Web?</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación"><span class="navbar-toggler-icon"></span></button>
+        <div id="menuPrincipal" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="solicitud.html">Solicitud HTTP</a></li>
+            <li class="nav-item"><a class="nav-link" href="servidor.html">Servidor</a></li>
+            <li class="nav-item"><a class="nav-link" href="respuesta.html">Respuesta HTML5</a></li>
+            <li class="nav-item"><a class="nav-link" href="ejemplo.html">Ejemplo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="page-hero">
+      <div class="container-xl">
+        <span class="eyebrow">Etapa 01 · Cliente</span>
+        <h1 class="page-title">El navegador hace una solicitud.</h1>
+        <p class="lead-copy">Al visitar una URL, el navegador prepara un mensaje HTTP que identifica el recurso deseado y la acción que debe realizarse.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-metodos">
+      <div class="container-xl">
+        <p class="section-kicker">Métodos frecuentes</p>
+        <h2 id="titulo-metodos" class="section-title">GET consulta; POST envía</h2>
+        <p class="section-copy">Los métodos describen la intención de una solicitud. Dos de los más comunes son GET y POST.</p>
+        <div class="row g-4">
+          <article class="col-lg-6">
+            <div class="method-card h-100">
+              <span class="method-badge">GET</span>
+              <h3 class="h3">Solicitar información</h3>
+              <p>Se usa para recuperar una página, una imagen o datos. Sus parámetros pueden aparecer en la URL.</p>
+              <div class="code-panel" role="group" aria-label="Ejemplo de solicitud GET">
+                <div class="code-label">SOLICITUD HTTP</div>
+                <pre><code>GET /articulos/web HTTP/1.1
+Host: ejemplo.com
+Accept: text/html</code></pre>
+              </div>
+            </div>
+          </article>
+          <article class="col-lg-6">
+            <div class="method-card h-100">
+              <span class="method-badge post">POST</span>
+              <h3 class="h3">Enviar información</h3>
+              <p>Se usa para enviar datos, por ejemplo al completar un formulario o crear un registro.</p>
+              <div class="code-panel" role="group" aria-label="Ejemplo de solicitud POST">
+                <div class="code-label">SOLICITUD HTTP</div>
+                <pre><code>POST /contacto HTTP/1.1
+Host: ejemplo.com
+Content-Type: application/json
+
+{"nombre":"Luis"}</code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="alert alert-warning mt-5" role="alert"><strong>Importante:</strong> HTTPS cifra la comunicación para proteger los datos mientras viajan por la red.</div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="titulo-partes">
+      <div class="container-xl">
+        <p class="section-kicker">Anatomía del mensaje</p>
+        <h2 id="titulo-partes" class="section-title">¿Qué contiene una solicitud?</h2>
+        <div class="table-responsive border rounded-4 bg-white shadow-sm mt-4">
+          <table class="table table-hover align-middle mb-0">
+            <caption class="visually-hidden">Partes principales de una solicitud HTTP y su función</caption>
+            <thead><tr><th scope="col">Parte</th><th scope="col">Función</th><th scope="col">Ejemplo</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Método</th><td>Indica la acción solicitada.</td><td><code>GET</code></td></tr>
+              <tr><th scope="row">Ruta</th><td>Identifica el recurso dentro del sitio.</td><td><code>/articulos/web</code></td></tr>
+              <tr><th scope="row">Cabeceras</th><td>Añaden contexto sobre cliente, formato o seguridad.</td><td><code>Accept: text/html</code></td></tr>
+              <tr><th scope="row">Cuerpo</th><td>Transporta datos cuando el método lo requiere.</td><td><code>{"nombre":"Ana"}</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="next-step" aria-labelledby="siguiente-paso">
+          <div><p class="mb-1 color-banner">Siguiente etapa</p><h2 id="siguiente-paso">La solicitud llega al servidor.</h2></div>
+          <a class="btn btn-light btn-lg" href="servidor.html">Continuar al servidor</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row g-4">
+        <section class="col-md-7" aria-labelledby="pie-proyecto">
+          <h2 id="pie-proyecto">Proyecto educativo</h2>
+          <p>Sitio rediseñado usando HTML5 y Bootstrap 5.</p>
+        </section>
+        <nav class="col-md-5" aria-labelledby="pie-recorrido">
+          <h2 id="pie-recorrido">Mapa del sitio</h2>
+          <ul class="footer-links">
+            <li><a href="solicitud.html">Solicitud HTTP</a></li>
+            <li><a href="servidor.html">Servidor</a></li>
+            <li><a href="respuesta.html">Respuesta HTML5</a></li>
+            <li><a href="ejemplo.html">Ejemplo y contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-bottom mb-0">UTPL - Tecnologías WEB</p>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

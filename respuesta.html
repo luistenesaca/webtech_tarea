@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explicación accesible de la respuesta HTML5 y del proceso de renderizado en el navegador.">
+  <title>Respuesta HTML5 | ¿Cómo funciona la Web?</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>¿Cómo funciona la Web?</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación"><span class="navbar-toggler-icon"></span></button>
+        <div id="menuPrincipal" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="solicitud.html">Solicitud HTTP</a></li>
+            <li class="nav-item"><a class="nav-link" href="servidor.html">Servidor</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="respuesta.html">Respuesta HTML5</a></li>
+            <li class="nav-item"><a class="nav-link" href="ejemplo.html">Ejemplo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="page-hero">
+      <div class="container-xl">
+        <span class="eyebrow">Etapa 03 · Navegador</span>
+        <h1 class="page-title">La respuesta se transforma en una página.</h1>
+        <p class="lead-copy">El navegador interpreta HTML, CSS y JavaScript para construir una interfaz visual e interactiva que la persona pueda usar.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-renderizado">
+      <div class="container-xl">
+        <p class="section-kicker">Renderizado</p>
+        <h2 id="titulo-renderizado" class="section-title">Cuatro acciones del navegador</h2>
+        <div class="row g-4 mt-2">
+          <article class="col-sm-6 col-xl-3"><div class="render-card"><span class="step-number" aria-hidden="true">01</span><strong>Interpreta HTML</strong><p class="mb-0">Construye la estructura y el orden del contenido.</p></div></article>
+          <article class="col-sm-6 col-xl-3"><div class="render-card"><span class="step-number" aria-hidden="true">02</span><strong>Aplica CSS</strong><p class="mb-0">Define colores, espacios, tipografía y distribución.</p></div></article>
+          <article class="col-sm-6 col-xl-3"><div class="render-card"><span class="step-number" aria-hidden="true">03</span><strong>Ejecuta JavaScript</strong><p class="mb-0">Añade comportamiento y actualiza la interfaz.</p></div></article>
+          <article class="col-sm-6 col-xl-3"><div class="render-card"><span class="step-number" aria-hidden="true">04</span><strong>Dibuja la página</strong><p class="mb-0">Presenta el resultado final en la pantalla.</p></div></article>
+        </div>
+        <div class="alert alert-info mt-5" role="note"><strong>Accesibilidad:</strong> una estructura HTML correcta ayuda al navegador y a las tecnologías de asistencia a comprender el contenido.</div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="titulo-semantica">
+      <div class="container-xl">
+        <p class="section-kicker">HTML5 semántico</p>
+        <h2 id="titulo-semantica" class="section-title">Etiquetas con significado</h2>
+        <p class="section-copy">Estos elementos describen el propósito de cada bloque y crean una estructura más clara.</p>
+        <div class="row g-3">
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;header&gt;</code><p class="mb-0 mt-2">Presenta la cabecera de una página o sección.</p></div></article>
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;nav&gt;</code><p class="mb-0 mt-2">Agrupa enlaces importantes de navegación.</p></div></article>
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;main&gt;</code><p class="mb-0 mt-2">Identifica el contenido principal y único.</p></div></article>
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;section&gt;</code><p class="mb-0 mt-2">Organiza contenido relacionado bajo un tema.</p></div></article>
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;article&gt;</code><p class="mb-0 mt-2">Representa una unidad de contenido independiente.</p></div></article>
+          <article class="col-sm-6 col-lg-4"><div class="semantic-card"><code>&lt;footer&gt;</code><p class="mb-0 mt-2">Contiene información final o complementaria.</p></div></article>
+        </div>
+        <div class="code-panel mt-5" role="group" aria-label="Ejemplo de estructura HTML5 semántica">
+          <div class="code-label">ESTRUCTURA HTML5</div>
+          <pre><code>&lt;header&gt;
+  &lt;nav aria-label="Navegación principal"&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main id="contenido-principal"&gt;
+  &lt;section aria-labelledby="titulo"&gt;
+    &lt;h1 id="titulo"&gt;Contenido&lt;/h1&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+        </div>
+        <aside class="next-step" aria-labelledby="siguiente-paso">
+          <div><p class="mb-1 color-banner">Última etapa</p><h2 id="siguiente-paso">Observa todo el proceso en contexto.</h2></div>
+          <a class="btn btn-light btn-lg" href="ejemplo.html">Ver el ejemplo</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row g-4">
+        <section class="col-md-7" aria-labelledby="pie-proyecto">
+          <h2 id="pie-proyecto">Proyecto educativo</h2>
+          <p>Sitio rediseñado usando HTML5 y Bootstrap 5.</p>
+        </section>
+        <nav class="col-md-5" aria-labelledby="pie-recorrido">
+          <h2 id="pie-recorrido">Mapa del sitio</h2>
+          <ul class="footer-links">
+            <li><a href="solicitud.html">Solicitud HTTP</a></li>
+            <li><a href="servidor.html">Servidor</a></li>
+            <li><a href="respuesta.html">Respuesta HTML5</a></li>
+            <li><a href="ejemplo.html">Ejemplo y contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-bottom mb-0">UTPL - Tecnologías WEB</p>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

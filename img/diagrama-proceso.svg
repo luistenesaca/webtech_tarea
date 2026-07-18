@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+  <title id="title">Recorrido de una solicitud web</title>
+  <desc id="desc">La URL genera una solicitud HTTP que viaja desde el navegador hasta un servidor. El servidor devuelve un documento HTML al navegador.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fbff"/><stop offset="1" stop-color="#e5f5fb"/></linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#008fbd"/></marker>
+  </defs>
+  <rect width="760" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="82" cy="210" r="48" fill="#fff" stroke="#008fbd" stroke-width="3"/>
+  <circle cx="82" cy="210" r="24" fill="none" stroke="#0b1f3a" stroke-width="3"/>
+  <path d="M58 210h48M82 186c-12 14-12 34 0 48M82 186c12 14 12 34 0 48" fill="none" stroke="#0b1f3a" stroke-width="3"/>
+  <text x="82" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#0b1f3a">URL</text>
+  <path d="M135 190H270" fill="none" stroke="#008fbd" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+  <rect x="170" y="145" width="82" height="30" rx="6" fill="#fff" stroke="#71c9e4"/>
+  <text x="211" y="165" text-anchor="middle" font-family="monospace" font-size="13" fill="#0b1f3a">GET /</text>
+  <rect x="280" y="92" width="250" height="236" rx="14" fill="#fff" stroke="#0b1f3a" stroke-width="3"/>
+  <circle cx="300" cy="112" r="5" fill="#0b1f3a"/><circle cx="316" cy="112" r="5" fill="#0b1f3a"/><circle cx="332" cy="112" r="5" fill="#0b1f3a"/>
+  <rect x="298" y="132" width="214" height="34" rx="6" fill="#fff" stroke="#9fb2c2"/>
+  <text x="310" y="154" font-family="Arial,sans-serif" font-size="13" fill="#52657a">https://www.ejemplo.com</text>
+  <rect x="298" y="184" width="214" height="72" rx="7" fill="#dbeaf3"/>
+  <rect x="298" y="270" width="62" height="34" rx="5" fill="#dbeaf3"/><rect x="374" y="270" width="62" height="34" rx="5" fill="#dbeaf3"/><rect x="450" y="270" width="62" height="34" rx="5" fill="#dbeaf3"/>
+  <text x="405" y="358" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#0b1f3a">NAVEGADOR</text>
+  <path d="M540 190H638" fill="none" stroke="#008fbd" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+  <rect x="555" y="145" width="82" height="30" rx="6" fill="#fff" stroke="#71c9e4"/>
+  <text x="596" y="165" text-anchor="middle" font-family="monospace" font-size="12" fill="#0b1f3a">HTTP/1.1</text>
+  <rect x="650" y="152" width="72" height="38" rx="8" fill="#fff" stroke="#0b1f3a" stroke-width="3"/><rect x="650" y="198" width="72" height="38" rx="8" fill="#fff" stroke="#0b1f3a" stroke-width="3"/><rect x="650" y="244" width="72" height="38" rx="8" fill="#fff" stroke="#0b1f3a" stroke-width="3"/>
+  <circle cx="703" cy="171" r="4" fill="#008fbd"/><circle cx="703" cy="217" r="4" fill="#008fbd"/><circle cx="703" cy="263" r="4" fill="#008fbd"/>
+  <text x="686" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" fill="#0b1f3a">SERVIDOR</text>
+  <path d="M650 300C560 395 210 395 135 255" fill="none" stroke="#1458d4" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#arrow)"/>
+  <rect x="318" y="370" width="174" height="32" rx="6" fill="#fff" stroke="#8aaee8"/>
+  <text x="405" y="391" text-anchor="middle" font-family="monospace" font-size="13" fill="#0b1f3a">HTML · 200 OK</text>
+</svg>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recorrido accesible para comprender cómo funciona la Web, desde la solicitud HTTP hasta la respuesta del navegador.">
+  <title>¿Cómo funciona la Web? | Inicio</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <span class="brand-mark" aria-hidden="true">W</span><span>¿Cómo funciona la Web?</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="menuPrincipal" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="solicitud.html">Solicitud HTTP</a></li>
+            <li class="nav-item"><a class="nav-link" href="servidor.html">Servidor</a></li>
+            <li class="nav-item"><a class="nav-link" href="respuesta.html">Respuesta HTML5</a></li>
+            <li class="nav-item"><a class="nav-link" href="ejemplo.html">Ejemplo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="hero">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="eyebrow">Guía visual · Paso a paso</span>
+            <h1 class="display-title">La Web, explicada con claridad.</h1>
+            <p class="lead-copy">Cada clic inicia un recorrido: el navegador crea una solicitud, un servidor la procesa y devuelve los recursos que forman la página.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg" href="#recorrido">Explorar el proceso</a>
+              <a class="btn btn-outline-primary btn-lg" href="ejemplo.html">Ver ejemplo práctico</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <figure class="mb-0">
+              <img class="hero-diagram" src="img/diagrama-proceso.svg" alt="Diagrama del navegador enviando una solicitud HTTP a un servidor y recibiendo una respuesta HTML">
+              <figcaption class="visually-hidden">Flujo básico de comunicación entre un navegador y un servidor web.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="recorrido" class="section" aria-labelledby="titulo-recorrido">
+      <div class="container-xl">
+        <p class="section-kicker">Recorrido principal</p>
+        <h2 id="titulo-recorrido" class="section-title">Cuatro etapas, una experiencia</h2>
+        <p class="section-copy">Sigue el orden recomendado para comprender qué ocurre desde que escribes una dirección hasta que ves el contenido en pantalla.</p>
+        <div class="row g-4">
+          <article class="col-sm-6 col-xl-3">
+            <a class="process-card h-100" href="solicitud.html">
+              <span class="step-number" aria-hidden="true">01</span>
+              <span><strong class="d-block">Solicitud HTTP</strong><small>El navegador pide un recurso.</small></span>
+            </a>
+          </article>
+          <article class="col-sm-6 col-xl-3">
+            <a class="process-card h-100" href="servidor.html">
+              <span class="step-number" aria-hidden="true">02</span>
+              <span><strong class="d-block">Servidor</strong><small>Procesa la petición recibida.</small></span>
+            </a>
+          </article>
+          <article class="col-sm-6 col-xl-3">
+            <a class="process-card h-100" href="respuesta.html">
+              <span class="step-number" aria-hidden="true">03</span>
+              <span><strong class="d-block">Respuesta</strong><small>Devuelve código y contenido.</small></span>
+            </a>
+          </article>
+          <article class="col-sm-6 col-xl-3">
+            <a class="process-card h-100" href="ejemplo.html">
+              <span class="step-number" aria-hidden="true">04</span>
+              <span><strong class="d-block">Renderizado</strong><small>La página aparece en pantalla.</small></span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="titulo-conceptos">
+      <div class="container-xl">
+        <p class="section-kicker">Conceptos esenciales</p>
+        <h2 id="titulo-conceptos" class="section-title">Las piezas que hacen posible la Web</h2>
+        <div class="row g-4 mt-1">
+          <article class="col-md-4">
+            <div class="info-card h-100">
+              <span class="icon-box" aria-hidden="true">URL</span>
+              <h3 class="h4 mt-4">Dirección</h3>
+              <p>La URL indica el protocolo, el dominio y la ubicación del recurso que queremos consultar.</p>
+            </div>
+          </article>
+          <article class="col-md-4">
+            <div class="info-card h-100">
+              <span class="icon-box" aria-hidden="true">HTTP</span>
+              <h3 class="h4 mt-4">Comunicación</h3>
+              <p>HTTP define cómo se estructuran los mensajes entre clientes y servidores.</p>
+            </div>
+          </article>
+          <article class="col-md-4">
+            <div class="info-card h-100">
+              <span class="icon-box" aria-hidden="true">HTML</span>
+              <h3 class="h4 mt-4">Contenido</h3>
+              <p>HTML organiza la información con una estructura comprensible para personas y tecnologías de asistencia.</p>
+            </div>
+          </article>
+        </div>
+        <div class="alert alert-info d-flex gap-3 mt-5" role="note">
+          <span aria-hidden="true">ⓘ</span>
+          <div><strong>Idea clave:</strong> la Web no es una sola tecnología; combina protocolos, servidores, documentos y navegadores.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row g-4">
+        <section class="col-md-7" aria-labelledby="pie-proyecto">
+          <h2 id="pie-proyecto">Proyecto educativo</h2>
+          <p>Sitio rediseñado usando HTML5 y Bootstrap 5.</p>
+        </section>
+        <nav class="col-md-5" aria-labelledby="pie-recorrido">
+          <h2 id="pie-recorrido">Mapa del sitio</h2>
+          <ul class="footer-links">
+            <li><a href="solicitud.html">Solicitud HTTP</a></li>
+            <li><a href="servidor.html">Servidor</a></li>
+            <li><a href="respuesta.html">Respuesta HTML5</a></li>
+            <li><a href="ejemplo.html">Ejemplo y contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-bottom mb-0">UTPL - Tecnologías WEB</p>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ejemplo práctico, formulario accesible y checklist WCAG del sitio Cómo funciona la Web.">
+  <title>Ejemplo y contacto | ¿Cómo funciona la Web?</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xl">
+        <a class="navbar-brand d-flex align-items-center" href="index.html"><span class="brand-mark" aria-hidden="true">W</span><span>¿Cómo funciona la Web?</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación"><span class="navbar-toggler-icon"></span></button>
+        <div id="menuPrincipal" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="solicitud.html">Solicitud HTTP</a></li>
+            <li class="nav-item"><a class="nav-link" href="servidor.html">Servidor</a></li>
+            <li class="nav-item"><a class="nav-link" href="respuesta.html">Respuesta HTML5</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="ejemplo.html">Ejemplo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="page-hero">
+      <div class="container-xl">
+        <span class="eyebrow">Etapa 04 · Aplicación</span>
+        <h1 class="page-title">Del clic a la pantalla.</h1>
+        <p class="lead-copy">Este ejemplo reúne el recorrido completo y muestra componentes de Bootstrap aplicados con criterios de usabilidad y accesibilidad.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-ejemplo">
+      <div class="container-xl">
+        <p class="section-kicker">Caso práctico</p>
+        <h2 id="titulo-ejemplo" class="section-title">Visitar una página educativa</h2>
+        <div class="row g-4 mt-2">
+          <article class="col-md-4"><div class="info-card h-100"><span class="badge text-bg-primary">Paso 1</span><h3 class="h4 mt-3">La persona actúa</h3><p>Escribe una URL o selecciona un enlace. El navegador crea una solicitud <code>GET</code>.</p></div></article>
+          <article class="col-md-4"><div class="info-card h-100"><span class="badge text-bg-primary">Paso 2</span><h3 class="h4 mt-3">El servidor responde</h3><p>Encuentra el recurso y devuelve <code>200 OK</code> junto con el documento HTML.</p></div></article>
+          <article class="col-md-4"><div class="info-card h-100"><span class="badge text-bg-primary">Paso 3</span><h3 class="h4 mt-3">El navegador renderiza</h3><p>Interpreta los archivos y presenta una interfaz que se adapta al dispositivo.</p></div></article>
+        </div>
+        <div class="table-responsive border rounded-4 bg-white shadow-sm mt-5">
+          <table class="table table-striped align-middle mb-0">
+            <caption class="visually-hidden">Tecnologías del ejemplo y función que cumplen</caption>
+            <thead><tr><th scope="col">Tecnología</th><th scope="col">Función</th><th scope="col">Aplicación en este sitio</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">HTML5</th><td>Estructura y significado</td><td>Regiones semánticas y formularios etiquetados</td></tr>
+              <tr><th scope="row">Bootstrap 5</th><td>Diseño responsive</td><td>Navbar, grid, cards, botones, alertas y acordeón</td></tr>
+              <tr><th scope="row">CSS propio</th><td>Identidad visual</td><td>Paleta, jerarquía tipográfica y foco visible</td></tr>
+              <tr><th scope="row">JavaScript</th><td>Interacción</td><td>Menú móvil, acordeón y confirmación del formulario</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="titulo-contacto">
+      <div class="container-xl">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <div class="contact-card">
+              <p class="section-kicker">Formulario</p>
+              <h2 id="titulo-contacto" class="section-title h1">Escríbenos tu pregunta</h2>
+              <p>Los campos obligatorios están identificados.</p>
+              <div id="mensaje-formulario" class="alert alert-success" role="status" tabindex="-1" hidden><strong>Mensaje preparado.</strong> La demostración se completó correctamente y no almacenó datos.</div>
+              <form id="formulario-contacto" class="needs-validation" novalidate>
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <label class="form-label" for="nombre">Nombre <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="ayuda-nombre">
+                    <div id="ayuda-nombre" class="form-text">Escribe cómo quieres que te llamemos.</div>
+                    <div class="invalid-feedback">Ingresa tu nombre.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="correo" name="correo" type="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Ingresa un correo válido.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="tema">Tema <span aria-hidden="true">*</span></label>
+                    <select class="form-select" id="tema" name="tema" required>
+                      <option value="">Selecciona una opción</option>
+                      <option>Solicitud HTTP</option>
+                      <option>Servidor y códigos de estado</option>
+                      <option>HTML5 y renderizado</option>
+                      <option>Accesibilidad web</option>
+                    </select>
+                    <div class="invalid-feedback">Selecciona un tema.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="mensaje">Pregunta <span aria-hidden="true">*</span></label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                    <div class="invalid-feedback">Escribe tu pregunta.</div>
+                  </div>
+                  <div class="col-12"><button class="btn btn-primary btn-lg" type="submit">Enviar mensaje</button></div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <aside class="col-lg-5" aria-labelledby="titulo-checklist">
+            <div class="checklist-card">
+              <span class="eyebrow">Validación de criterios de accesibilidad</span>
+              <h2 id="titulo-checklist" class="h3 mt-3">Checklist de accesibilidad aplicada</h2>
+              <ul class="checklist">
+                <li><span class="check" aria-hidden="true">✓</span><span>Contraste adecuado entre texto y fondo.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Jerarquía de encabezados lógica.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Enlace para ir a la página principal.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Foco visible en enlaces, botones y controles.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Imagen con texto alternativo descriptivo.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Formularios con etiquetas e instrucciones.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>HTML5 semántico y orden de lectura claro.</span></li>
+                <li><span class="check" aria-hidden="true">✓</span><span>Diseño adaptable y movimiento reducido.</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row g-4">
+        <section class="col-md-7" aria-labelledby="pie-proyecto">
+          <h2 id="pie-proyecto">Proyecto educativo</h2>
+          <p>Sitio rediseñado usando HTML5 y Bootstrap 5.</p>
+        </section>
+        <nav class="col-md-5" aria-labelledby="pie-recorrido">
+          <h2 id="pie-recorrido">Mapa del sitio</h2>
+          <ul class="footer-links">
+            <li><a href="solicitud.html">Solicitud HTTP</a></li>
+            <li><a href="servidor.html">Servidor</a></li>
+            <li><a href="respuesta.html">Respuesta HTML5</a></li>
+            <li><a href="ejemplo.html">Ejemplo y contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-bottom mb-0">UTPL - Tecnologías WEB</p>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
